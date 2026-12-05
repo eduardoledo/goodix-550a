@@ -1,0 +1,2 @@
+# Goodix 27c6:550a: USB autosuspend makes enrollment stall with the TOD driver.
+ACTION=="add|change", SUBSYSTEM=="usb", ATTR{idVendor}=="27c6", ATTR{idProduct}=="550a", ATTR{power/control}="on"
